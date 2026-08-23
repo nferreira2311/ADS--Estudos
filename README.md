@@ -16,8 +16,7 @@ Este repositório tem como objetivo registrar minha evolução na área de progr
 - Git e GitHub
 
 ## Organização do repositório
-01-basico
-02-vetores
-03-matrizes
-04-projetos
-
+📂 01-basico
+📂 02-vetores
+📂 03-matrizes
+📂 04-projetos
